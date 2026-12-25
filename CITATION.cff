@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the archived version of this replication package."
 type: software
 title: "Replication package for An Executable Decision Framework for Self-Healing Web Tests: Design and Analytical Evaluation"
-version: "1.5.0"
+version: "1.5.1"
 authors:
   - family-names: "Herkiloğlu"
     given-names: "Kadir"
@@ -13,6 +13,5 @@ authors:
     affiliation: "Ankara University"
     orcid: "https://orcid.org/0000-0002-4156-4238"
 repository-code: "https://github.com/herkiloglu/self-healing-web-test-framework"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
+abstract: "Replication scripts for an executable framework for self-healing web tests. Code is licensed under MIT. Synthetic data are separately licensed under CC BY 4.0 as specified in DATA-LICENSE.md. Version 1.5.1 updates citation metadata only; the v1.5.0 experiments are unchanged."
